@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "modelFamily": "lfm3-vl-2b",
+  "upstreamRepo": "LiquidAI/LFM3-VL-2B",
+  "upstreamRevision": "23387beda43c60310348e83e25f78f33c3140d3a",
+  "releaseRepo": "harshav/LFM3-VL-2B-CoreAI",
+  "defaultVariant": "gpu-int8-all",
+  "variants": [
+    {
+      "id": "gpu-int8-all",
+      "target": "gpu",
+      "precision": "int8-all",
+      "decoderAsset": "gpu-int8-all/decoder.aimodel",
+      "visionAsset": "shared/vision.aimodel",
+      "totalSizeMB": 2650.7,
+      "sha256": {
+        "gpu-int8-all/decoder.aimodel": "6399556031be9cf34b763deebefae22bf2363e7f47305ee68531fc199d4827e0",
+        "shared/vision.aimodel": "a845daa45907c93756d1499a5edb9cf4b7a63ae73e4805e5765868c0eb4be332"
+      },
+      "metrics": {}
+    },
+    {
+      "id": "gpu-int4-w13",
+      "target": "gpu",
+      "precision": "int4-w13",
+      "decoderAsset": "gpu-int4-w13/decoder.aimodel",
+      "visionAsset": "shared/vision.aimodel",
+      "totalSizeMB": 2290.7,
+      "sha256": {
+        "gpu-int4-w13/decoder.aimodel": "1e343c523a01ebb268f7d25463a55a7c32d91e1119f12f5ec8b45aa743a632e7",
+        "shared/vision.aimodel": "a845daa45907c93756d1499a5edb9cf4b7a63ae73e4805e5765868c0eb4be332"
+      },
+      "metrics": {}
+    }
+  ]
+}

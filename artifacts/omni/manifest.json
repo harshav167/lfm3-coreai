@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "modelFamily": "lfm3-omni-2b",
+  "upstreamRepo": "LiquidAI/LFM3-Omni-2B",
+  "upstreamRevision": "c01718a568e53ae936e6b5e1ff5ab2de7d7f388b",
+  "releaseRepo": "harshav/LFM3-Omni-2B-CoreAI",
+  "defaultVariant": "gpu-int8-all",
+  "variants": [
+    {
+      "id": "gpu-int8-all",
+      "target": "gpu",
+      "precision": "int8-all",
+      "decoderAsset": "gpu-int8-all/decoder.aimodel",
+      "visionAsset": "shared/vision.aimodel",
+      "audioEncoderAsset": "shared/audio-enc.aimodel",
+      "depthAsset": "shared/depth.aimodel",
+      "codecAsset": "shared/codec.aimodel",
+      "totalSizeMB": 3238.9,
+      "sha256": {
+        "gpu-int8-all/decoder.aimodel": "a6b442d847b3dc1d663ab8ad07a7a422a780ac67fa2e7f565b712c1d31928951",
+        "shared/vision.aimodel": "190540c138212ac09e8590bd923caab658bb10ce6ce9de4f7f6e752f73c27ebb",
+        "shared/audio-enc.aimodel": "a9338f87aa3eb19f9c4d2916feef12ead73b0e6c3e7e67bb6127aa252ec9074f",
+        "shared/depth.aimodel": "551a35bcd346ab0bd48860d3e83802108be6518ae5bd48407fab2d7c8976cbd3",
+        "shared/codec.aimodel": "f8fcddf56cbbd679cfddda60dc49fd5df21ce37e30fc21f24a250b62e75b7b0c"
+      },
+      "metrics": {}
+    },
+    {
+      "id": "gpu-int4-w13",
+      "target": "gpu",
+      "precision": "int4-w13",
+      "decoderAsset": "gpu-int4-w13/decoder.aimodel",
+      "visionAsset": "shared/vision.aimodel",
+      "audioEncoderAsset": "shared/audio-enc.aimodel",
+      "depthAsset": "shared/depth.aimodel",
+      "codecAsset": "shared/codec.aimodel",
+      "totalSizeMB": 2878.9,
+      "sha256": {
+        "gpu-int4-w13/decoder.aimodel": "86a2268c1a63bb4a0bee8019f076ab76add960efcc05e1cdd8f379462e0f6671",
+        "shared/vision.aimodel": "190540c138212ac09e8590bd923caab658bb10ce6ce9de4f7f6e752f73c27ebb",
+        "shared/audio-enc.aimodel": "a9338f87aa3eb19f9c4d2916feef12ead73b0e6c3e7e67bb6127aa252ec9074f",
+        "shared/depth.aimodel": "551a35bcd346ab0bd48860d3e83802108be6518ae5bd48407fab2d7c8976cbd3",
+        "shared/codec.aimodel": "f8fcddf56cbbd679cfddda60dc49fd5df21ce37e30fc21f24a250b62e75b7b0c"
+      },
+      "metrics": {}
+    }
+  ]
+}
